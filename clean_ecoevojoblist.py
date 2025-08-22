@@ -7,6 +7,7 @@
 # Also, I'll really appreciate if you would like to share more job information!
 # Please feel free to add it either in the ecoevojobs spreadsheet or by contacting me directly.
 
+# Step 0: download the google sheet and save the page that you want to look at.
 
 import os
 import pandas as pd
@@ -14,7 +15,7 @@ import pandas as pd
 
 dir="/Users/test/c6googledrive/projects/job_2025/ecoevolist" # Change it to your directory.
 os.chdir(dir)
-file="ecoevojobs.net_250822.csv"
+file="ecoevojobs.net_250822.csv" # Change it to your file name.
 
 
 # First, find the line number where header starts
